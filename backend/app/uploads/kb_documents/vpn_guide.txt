@@ -1,0 +1,7 @@
+Company VPN Setup Guide
+
+To connect to the company VPN on Windows, open the VPN client, enter your company email, approve MFA, and click Connect.
+
+For Mac users, install the company VPN client, enter the server address vpn.company.com, login with company email, approve MFA from the authenticator app, and click Connect.
+
+If VPN fails after password reset, clear saved credentials and restart the VPN client.

@@ -1,0 +1,37 @@
+# ==========================
+# Python
+# ==========================
+backend/myvenv/
+backend/__pycache__/
+backend/readme.md
+*.pyc
+
+# Environment Variables
+backend/.env
+
+# SQLite Database
+backend/*.db
+
+# Vector Database
+backend/vector_db/
+
+# React
+frontend/node_modules/
+frontend/dist/
+frontend/README.md
+frontend/sample.txt
+frontend/ticketform.txt
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+sample.txt
+ticketform.txt
